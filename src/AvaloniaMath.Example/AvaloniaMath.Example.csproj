@@ -1,8 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <TargetFrameworks>net462;net8.0</TargetFrameworks>
+        <TargetFrameworks>net8.0</TargetFrameworks>
         <IsPackable>false</IsPackable>
-        <PlatformTarget Condition="'$(TargetFramework)' == 'net462'">x64</PlatformTarget>
         <ApplicationManifest>app.manifest</ApplicationManifest>
 
         <!-- For System.Diagnostics.ConsoleTraceListener and Avalonia.LoggingExtensions.LogToTrace -->
@@ -20,12 +19,8 @@
     </ItemGroup>
     <ItemGroup>
         <PackageReference Include="Avalonia.Desktop" />
-        <PackageReference Include="Avalonia.Diagnostics" Condition=" '$(Configuration)' == 'Debug' " />
-        <PackageReference Include="Avalonia.ReactiveUI" />
+        <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Condition=" '$(Configuration)' == 'Debug' " />
         <PackageReference Include="Avalonia.Themes.Fluent" />
-    </ItemGroup>
-    <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFramework' ">
-        <PackageReference Include="Avalonia.Direct2D1" />
     </ItemGroup>
     <ItemGroup>
         <ProjectReference Include="..\AvaloniaMath\AvaloniaMath.csproj" />

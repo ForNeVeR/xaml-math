@@ -5,12 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased] (3.0.0)
 ### Removed
-- **(Breaking change!)** Support for .NET 6 and 7. The new list of supported frameworks:
+- **(Breaking change!)** Support for .NET 6 and 7, and (for **Avalonia-Math**) for .NET Framework 4.6.2 and .NET Standard 2.0, since Avalonia 12 only supports .NET 8 or later. The new list of supported frameworks:
   - for **WPF-Math**: **.NET Framework 4.6.2** or later, **.NET 8** or later;
-  - for **Avalonia-Math**: **.NET Framework 4.6.2** or later, **.NET Standard 2.0** or later, **.NET 8** or later.
+  - for **Avalonia-Math**: **.NET 8** or later.
 
 ### Changed
 - The exception classes are now `sealed` (should not break anything, since there never was any sense in extending them in the user code).
+- **(Breaking change!)** AvaloniaMath is now based on (and thus compatible with) Avalonia 12.
 - Avalonia: `AvaloniaMathFontProvider::Instance` is now read-only.
 
 ## [2.1.0] - 2023-07-15
