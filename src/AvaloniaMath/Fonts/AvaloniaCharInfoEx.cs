@@ -15,7 +15,7 @@ internal static class AvaloniaCharInfoEx
         var characterUInt = (uint)info.Character;
         var glyphTypeface = typeface.GlyphTypeface;
 
-        if (!glyphTypeface.TryGetGlyph(characterUInt, out var glyphIndex))
+        if (!glyphTypeface.CharacterToGlyphMap.TryGetGlyph((int)characterUInt, out var glyphIndex))
         {
             var fontName = typeface.FontFamily.FamilyNames.First();
             var characterHex = characterUInt.ToString("X4");

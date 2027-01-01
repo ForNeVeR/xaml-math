@@ -11,8 +11,6 @@ WPF-Math supports the following .NET variants:
 - .NET 8 or later
 
 Avalonia-Math supports:
-- .NET Framework 4.6.2 or later
-- .NET Standard 2.0 or later
 - .NET 8 or later
 
 A part of XAML-Math independent of the UI frameworks is published on NuGet as [XAML-Math Shared Code][nuget-xaml]: [![NuGet][badge-nuget-xaml]][nuget-xaml]

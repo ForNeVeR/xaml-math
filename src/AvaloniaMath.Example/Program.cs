@@ -1,7 +1,6 @@
 using System;
 using System.Diagnostics;
 using Avalonia;
-using Avalonia.ReactiveUI;
 
 namespace AvaloniaMath.Example;
 
@@ -19,16 +18,11 @@ class Program
 
     public static AppBuilder BuildAvaloniaApp()
     {
-        return AppBuilder.Configure<App>()
-#if NETCOREAPP
-            .UsePlatformDetect()
-#else
-            .UseDirect2D1()
-            .UseWin32()
-#endif
+        var builder = AppBuilder.Configure<App>()
+            .UsePlatformDetect();
 #if DEBUG
-            .LogToTrace()
+        builder = builder.LogToTrace();
 #endif
-            .UseReactiveUI();
+        return builder;
     }
 }

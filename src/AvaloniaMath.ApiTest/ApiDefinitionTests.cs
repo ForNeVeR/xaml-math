@@ -5,8 +5,6 @@ namespace AvaloniaMath.ApiTest;
 public class ApiDefinitionTests : ApiDefinitionTestsBase
 {
     [Theory]
-    [InlineData("AvaloniaMath.net462.cs")]
-    [InlineData("AvaloniaMath.netstandard2.0.cs")]
     [InlineData("AvaloniaMath.net8.0.cs")]
     public Task AvaloniaMath(string fileName) => DoTest(fileName);
 
